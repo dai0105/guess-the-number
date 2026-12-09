@@ -871,3 +871,104 @@ button:focus-visible {
         font-size: 13px;
     }
 }
+
+/* =========================
+ NINJA AdMax
+ CSSファイルの一番最後に置く
+========================= */
+
+
+.game-ad,
+.game-ad-container {
+ box-sizing: border-box;
+ padding: 0;
+ background: transparent;
+ border: 0;
+ border-radius: 0;
+ box-shadow: none;
+}
+
+
+.game-ad {
+ position: relative;
+ left: 50%;
+ margin: 28px 0 40px;
+ transform: translateX(-50%);
+ text-align: center;
+ overflow: visible;
+}
+
+
+.game-ad-label {
+ margin: 0 0 8px;
+ padding: 0;
+ color: var(--text-light);
+ font-size: 0.7rem;
+ line-height: 1;
+ letter-spacing: 0.12em;
+ background: transparent;
+ border: 0;
+ box-shadow: none;
+}
+
+
+.game-ad-container {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ margin: 0 auto;
+ overflow: visible;
+}
+
+
+/* =========================
+ PC
+========================= */
+
+
+.game-ad.game-ad-pc {
+ display: block !important;
+ width: 728px;
+ max-width: calc(100vw - 32px);
+}
+
+
+.game-ad.game-ad-pc .game-ad-container {
+ width: 728px;
+ max-width: 100%;
+}
+
+
+/* PCではスマホ広告を非表示 */
+
+
+.game-ad.game-ad-sp {
+ display: none !important;
+}
+
+
+/* =========================
+ SMARTPHONE
+========================= */
+
+
+@media (max-width: 767px) {
+
+
+ .game-ad.game-ad-pc {
+  display: none !important;
+ }
+
+
+ .game-ad.game-ad-sp {
+  display: block !important;
+  width: 320px;
+  max-width: calc(100vw - 16px);
+ }
+
+
+ .game-ad.game-ad-sp .game-ad-container {
+  width: 320px;
+  max-width: 100%;
+ }
+}
